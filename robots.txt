@@ -1,3 +1,65 @@
+# robots.txt - Daniella Lombardi Advocacia e Consultoria Jurídica
+# https://www.daniellalombardi.com.br/
+
+# ------------------------------------------------------------
+# 1) BUSCADORES TRADICIONAIS (base de Google AI e Microsoft Copilot)
+# ------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# ------------------------------------------------------------
+# 2) ROBÔS DE BUSCA E CITAÇÃO DE IA (permitidos de propósito)
+#    Servem para localizar e citar o site nas respostas.
+# ------------------------------------------------------------
+# ChatGPT (busca) e acesso a pedido do usuário
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity (busca) e acesso a pedido do usuário
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Claude (busca) e acesso a pedido do usuário
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# ------------------------------------------------------------
+# 3) ROBÔS DE TREINAMENTO DE IA (liberados nesta configuração)
+#    Para bloquear algum, troque "Allow: /" por "Disallow: /".
+#    Bloquear estes NÃO tira o site das buscas acima.
+#    Atenção: o Google-Extended também alimenta o Gemini; manter
+#    liberado favorece a presença do escritório nas respostas do Gemini.
+# ------------------------------------------------------------
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# ------------------------------------------------------------
+# 4) DEMAIS ROBÔS
+# ------------------------------------------------------------
 User-agent: *
 Allow: /
 
