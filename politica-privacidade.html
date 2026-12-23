@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidade | Daniella Lombardi Advocacia</title>
-<meta name="description" content="Política de Privacidade do escritório Daniella Lombardi Advocacia e Consultoria Jurídica.">
+<title>Política de Privacidade | Daniella Lombardi</title>
+<meta name="description" content="Como o escritório Daniella Lombardi trata dados pessoais e cookies neste site.">
 <meta name="robots" content="noindex, follow">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V4KK1M21JL"></script>
@@ -112,7 +112,7 @@
 
   <section>
     <h2>1. Quem somos</h2>
-    <p>Esta Política de Privacidade se aplica ao site <strong>daniellalombardi.com.br</strong>, de titularidade de <strong>Daniella Lombardi Advocacia e Consultoria Jurídica</strong> (OAB/SP Nº 327.665), com sede em R. Maria Curupaiti, 441, Cj. 2007 D, Vila Ester, Zona Norte, São Paulo/SP, CEP 02452-001. Nós somos os controladores dos dados pessoais tratados por meio deste site, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+    <p>Esta Política de Privacidade se aplica ao site <strong>daniellalombardi.com.br</strong>, de titularidade de <strong>Daniella Lombardi Advocacia e Consultoria Jurídica</strong> (OAB/SP Nº 327.665), com sede em R. Maria Curupaiti, 441, Cj. 2007 D, Vila Ester (região de Santana) – Zona Norte, São Paulo/SP, CEP 02452-001. Nós somos os controladores dos dados pessoais tratados por meio deste site, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
   </section>
 
   <section>
@@ -172,7 +172,7 @@
       <p>OAB/SP Nº 327.665</p>
       <p>E-mail: <a href="mailto:contato@daniellalombardi.com.br">contato@daniellalombardi.com.br</a></p>
       <p>WhatsApp: <a href="https://wa.me/5511963036655" target="_blank" rel="noopener">(11) 96303-6655</a></p>
-      <p>Endereço: R. Maria Curupaiti, 441, Cj. 2007 D, Vila Ester, Zona Norte, São Paulo/SP, CEP 02452-001</p>
+      <p>Endereço: R. Maria Curupaiti, 441, Cj. 2007 D, Vila Ester (região de Santana) – Zona Norte, São Paulo/SP, CEP 02452-001</p>
     </div>
   </section>
 </main>
@@ -210,6 +210,9 @@
   }
   if(document.body){show();}else{document.addEventListener('DOMContentLoaded',show);}
 })();
+</script>
+<script id="contato-eventos">
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||typeof gtag!=='function')return;var h=a.getAttribute('href');var m=/wa\.me|api\.whatsapp/.test(h)?'whatsapp':/^mailto:/.test(h)?'email':/^tel:/.test(h)?'telefone':'';if(m)gtag('event','generate_lead',{method:m,page_path:location.pathname});},true);
 </script>
 </body>
 </html>
